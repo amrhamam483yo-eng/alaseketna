@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">على سكتنا</string>
+    <string name="tagline">على سكتنا وحاسس بيك</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_activity">رحلاتي</string>
+    <string name="nav_driving">أنا سايق</string>
+    <string name="nav_wallet">المحفظة</string>
+    <string name="nav_profile">حسابي</string>
+
+    <string name="tab_people">ركوب مشترك</string>
+    <string name="tab_package">توصيل طرد</string>
+
+    <string name="empty_feed_title">مفيش حد على سكتك دلوقتي</string>
+    <string name="empty_feed_subtitle">يلا كن أول واحد ينشر رحلته!</string>
+
+    <string name="btn_im_driving">أنا سايق</string>
+    <string name="driving_destination_hint">إنت رايح فين؟</string>
+    <string name="driving_seats">المقاعد المتاحة</string>
+    <string name="driving_package_space">في مكان لطرد؟</string>
+    <string name="driving_post_route">انشر رحلتك</string>
+
+    <string name="wallet_balance">الرصيد</string>
+    <string name="wallet_held_escrow">محجوز في الضمان</string>
+    <string name="wallet_top_up">شحن المحفظة</string>
+    <string name="wallet_withdraw">سحب</string>
+    <string name="wallet_history">آخر العمليات</string>
+
+    <string name="profile_driver_rating">تقييم كسايق</string>
+    <string name="profile_package_rating">تقييم كموصل طرود</string>
+    <string name="profile_member_since">عضو من</string>
+    <string name="profile_verified">حساب موثّق</string>
+
+    <string name="cost_share_label">المساهمة التقديرية</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sky_blue">#3FA9D8</color>
+    <color name="sky_blue_dark">#1F6E93</color>
+    <color name="mint_green">#3ECF9B</color>
+    <color name="mint_green_dark">#1E9E73</color>
+    <color name="amber">#E8A33F</color>
+    <color name="ink">#1B2733</color>
+    <color name="slate">#50606E</color>
+    <color name="mist">#EAF6F5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+</resources>

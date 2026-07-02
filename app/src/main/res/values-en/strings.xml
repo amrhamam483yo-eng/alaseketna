@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ala Seketna</string>
+    <string name="tagline">On our way, and we\'ve got you</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_driving">I\'m Driving</string>
+    <string name="nav_wallet">Wallet</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="tab_people">People Ride-share</string>
+    <string name="tab_package">Package Delivery</string>
+
+    <string name="empty_feed_title">No one\'s heading your way yet</string>
+    <string name="empty_feed_subtitle">Be the first to post a route!</string>
+
+    <string name="btn_im_driving">I\'m Driving</string>
+    <string name="driving_destination_hint">Where are you heading?</string>
+    <string name="driving_seats">Available seats</string>
+    <string name="driving_package_space">Space for a package?</string>
+    <string name="driving_post_route">Post your route</string>
+
+    <string name="wallet_balance">Balance</string>
+    <string name="wallet_held_escrow">Held in escrow</string>
+    <string name="wallet_top_up">Top up</string>
+    <string name="wallet_withdraw">Withdraw</string>
+    <string name="wallet_history">Recent transactions</string>
+
+    <string name="profile_driver_rating">Driver rating</string>
+    <string name="profile_package_rating">Package handler rating</string>
+    <string name="profile_member_since">Member since</string>
+    <string name="profile_verified">Verified account</string>
+
+    <string name="cost_share_label">Estimated cost share</string>
+</resources>
